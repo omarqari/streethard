@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-11-29",
+    "pass1_sale": 49,
+    "pass1_rent": null,
+    "active": 714,
+    "delisted": 0,
+    "status": "abort"
+  },
+  {
     "date": "2026-11-22",
     "pass1_sale": 49,
     "pass1_rent": null,
@@ -468,14 +476,6 @@
     "pass1_sale": 188,
     "pass1_rent": 31,
     "active": 549,
-    "delisted": 0,
-    "status": "ok"
-  },
-  {
-    "date": "2026-06-28",
-    "pass1_sale": 190,
-    "pass1_rent": 32,
-    "active": 545,
     "delisted": 0,
     "status": "ok"
   }
